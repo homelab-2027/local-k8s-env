@@ -2,6 +2,8 @@
 
 Follow the guide bellow to setup kind on your machine.
 
+> Note: We're using docker-desktop here because it's a simple way to install Docker. However, its drawback is that it requires virtualization, as docker-desktop runs on a virtual machine. If this doesn't suit you, you can install Docker in other ways, or even create a Kind cluster inside a Docker container with DinD.
+
 ## Prerequisites
 
 1. Enable virtualization on your machine
